@@ -1,1 +1,1 @@
-# This is my first project for learning React.js. Created by Souptik Ghosh as a part of React learning journey
+### This is my first project for learning React.js. Created as a part of React learning journey
